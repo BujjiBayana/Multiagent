@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" id="Definitions_1" targetNamespace="http://bpmn.io/schema/bpmn">
+  <bpmn:process id="Process_1" isExecutable="false">
+    <!-- Invalid Start Event: Has incoming flow -->
+    <bpmn:startEvent id="StartEvent_1" name="Start">
+      <bpmn:outgoing>Flow_1</bpmn:outgoing>
+      <bpmn:incoming>Flow_Invalid_Incoming</bpmn:incoming>
+    </bpmn:startEvent>
+    
+    <!-- Task missing name -->
+    <bpmn:task id="Task_1">
+      <bpmn:incoming>Flow_1</bpmn:incoming>
+      <bpmn:outgoing>Flow_2</bpmn:outgoing>
+    </bpmn:task>
+    
+    <!-- End Event with outgoing flow (Invalid) and missing name -->
+    <bpmn:endEvent id="EndEvent_1">
+      <bpmn:incoming>Flow_2</bpmn:incoming>
+      <bpmn:outgoing>Flow_Invalid_Outgoing</bpmn:outgoing>
+    </bpmn:endEvent>
+    
+    <!-- Sequence Flows -->
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="StartEvent_1" targetRef="Task_1" />
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="Task_1" targetRef="EndEvent_1" />
+    
+    <!-- Invalid Sequence Flows (Orphaned refs) -->
+    <bpmn:sequenceFlow id="Flow_Invalid_Incoming" sourceRef="NonExistent" targetRef="StartEvent_1" />
+    <bpmn:sequenceFlow id="Flow_Invalid_Outgoing" sourceRef="EndEvent_1" targetRef="NonExistent2" />
+    
+    <!-- Disconnected Task (Orphan ID but valid structure locally) -->
+    <bpmn:task id="Task_Orphan" name="Orphan Task">
+        <!-- logic says task must have incoming/outgoing. loops are checked. this has none. -->
+    </bpmn:task>
+    
+  </bpmn:process>
+</bpmn:definitions>

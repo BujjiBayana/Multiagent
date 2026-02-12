@@ -1,0 +1,915 @@
+<?xml version="1.0" encoding="UTF-8"?><definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:signavio="http://www.signavio.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" exporter="Signavio Process Editor, http://www.signavio.com" exporterVersion="17.13.0" expressionLanguage="http://www.w3.org/TR/XPath" id="b744294f-127e-445d-86a6-1e755bdf9cbc" name="EML_2023_5D2_EN_XX_V1.0" targetNamespace="http://www.sap.com/powerdesigner-web/bpm/bpmn2/" typeLanguage="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL http://www.omg.org/spec/BPMN/2.0/20100501/BPMN20.xsd">
+   <collaboration id="sid-fb22235b-45f4-49cb-b434-842187251ca1">
+      <extensionElements>
+         <signavio:signavioDiagramMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-kpi" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="m2processriskquestionaire" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-businessdeliverables" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="itsystems" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-bpmncontrol" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-generallineofbusinesslob" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-m2processcontinuityplan" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="processslas" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-nistcontrolresponsibilites" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-generalprocessofficem" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-m2processcontinuitystatus" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-maturitylevel" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="processmanagernew" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-lastreviewedon" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="businessownernew" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-businesscapability" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-m1knowledgetransfertext" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-m3continuousimprovementproc" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-riskampcontrolscontrolrespo" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-generalrelateddiagrams" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-grccontrol" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-grcprocessid" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="certificationstandards" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-generaldirectresponsibl" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="businessunit" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-lastreviewcommentm" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-ppi" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-variants" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+         <signavio:signavioDiagramMetaData metaKey="revisionid" metaValue="5c407634d43b48c9983c830117ec4d3d"/>
+      </extensionElements>
+      <participant id="c3e7a88a-717f-431e-ba09-aa9cc40353e9" name="5D2 - Advanced Intercompany Sales " processRef="process-c3e7a88a-717f-431e-ba09-aa9cc40353e9">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+   </collaboration>
+   <process id="process-c3e7a88a-717f-431e-ba09-aa9cc40353e9" isClosed="false" isExecutable="false" name="5D2 - Advanced Intercompany Sales " processType="None">
+      <extensionElements/>
+      <laneSet id="sid-800121c9-3e86-4180-8bb5-cd9f9a68c3fb">
+         <lane id="a6edf3327-e2f9-46b7-a05b-f138779b8c98" name="Internal Sales Representative (Ordering Company)">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue=""/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+               <signavio:signavioMetaData metaKey="meta-organisationlane" metaValue=""/>
+            </extensionElements>
+            <flowNodeRef>e0329d24-572c-4316-8406-d9ef220c0c1f</flowNodeRef>
+            <flowNodeRef>a7e0558a7-6e63-40d6-b6ed-44392488b827</flowNodeRef>
+         </lane>
+         <lane id="c75d8a34-20cf-4330-8efe-412f69269ef5" name="Billing Clerk (Ordering Company)">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue=""/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+               <signavio:signavioMetaData metaKey="meta-organisationlane" metaValue=""/>
+            </extensionElements>
+            <flowNodeRef>d1cf4baf-2db0-46a8-8fef-5e4ab031c257</flowNodeRef>
+            <flowNodeRef>a10c139b8-b49a-43b6-85a3-e40e85a059ad</flowNodeRef>
+         </lane>
+         <lane id="a88491afd-012b-41a3-a1e0-336d8e02c1ec" name="System">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue=""/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+               <signavio:signavioMetaData metaKey="meta-organisationlane" metaValue=""/>
+            </extensionElements>
+            <flowNodeRef>a80a873a2-ae65-43b2-a15f-6b08bb96a9fb</flowNodeRef>
+            <flowNodeRef>a6c8805ae-9278-424a-a82c-a149343011b4</flowNodeRef>
+            <flowNodeRef>a8b11fbcd-f372-4a56-a3db-0dd68b6d7293</flowNodeRef>
+            <flowNodeRef>a871e5a22-009b-4349-9e4d-326ad62c969d</flowNodeRef>
+            <flowNodeRef>a55be7249-ce65-4039-8e25-1c631be976b1</flowNodeRef>
+            <flowNodeRef>f563709c-57de-4daf-9035-cabcf6c1378e</flowNodeRef>
+         </lane>
+         <lane id="a7c169eaa-e389-4f80-8f66-58ff87c70b71" name="Shipping Specialist (Delivering Company)">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue=""/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+               <signavio:signavioMetaData metaKey="meta-organisationlane" metaValue=""/>
+            </extensionElements>
+            <flowNodeRef>a949d38aa-e460-4b52-b937-2c620db15466</flowNodeRef>
+            <flowNodeRef>b10fb150-aed3-4305-a5c2-d557173ac062</flowNodeRef>
+            <flowNodeRef>a09124f25-04f7-41b8-8ad1-2f5bba96ee60</flowNodeRef>
+            <flowNodeRef>fe9bdcae-3fd1-48de-88ef-048a176bb4fa</flowNodeRef>
+         </lane>
+         <lane id="d55f6f9d-78e1-499f-afc8-db734f4ae462" name="Billing Clerk (Delivering Company)">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue=""/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+               <signavio:signavioMetaData metaKey="meta-organisationlane" metaValue=""/>
+            </extensionElements>
+            <flowNodeRef>d6518668-2689-4bc9-b1e1-f790a6343d14</flowNodeRef>
+         </lane>
+      </laneSet>
+      <userTask completionQuantity="1" id="e0329d24-572c-4316-8406-d9ef220c0c1f" implementation="##unspecified" isForCompensation="false" name="Create Sales Orders" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>a1a0170b4-eb14-4811-92fa-15d897e0d9b8</incoming>
+         <outgoing>a13d54897-2c08-4ca2-9259-3ce05843ae1e</outgoing>
+         <outgoing>a16e2bd81-2b4e-4d2a-9edb-f674b0dfd4b9</outgoing>
+      </userTask>
+      <startEvent id="a7e0558a7-6e63-40d6-b6ed-44392488b827" isInterrupting="true" name="Start Event1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="preceedingprocesses" metaValue=""/>
+         </extensionElements>
+         <outgoing>a1a0170b4-eb14-4811-92fa-15d897e0d9b8</outgoing>
+      </startEvent>
+      <userTask completionQuantity="1" id="d1cf4baf-2db0-46a8-8fef-5e4ab031c257" implementation="##unspecified" isForCompensation="false" name="Create Customer Invoice (F2)" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>a21d68832-285a-4df8-a4f9-2e3f6a8a6669</incoming>
+         <outgoing>f9fff7e8-859d-4dfe-8cde-547fa79802fa</outgoing>
+      </userTask>
+      <task completionQuantity="1" id="a10c139b8-b49a-43b6-85a3-e40e85a059ad" isForCompensation="false" name="Process Intercompany Supplier Invoice" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>a1710e834-a04b-41d3-b955-3648aa455266</incoming>
+         <outgoing>a7c1cffce-5366-4546-9d2d-c2bd12ffb348</outgoing>
+      </task>
+      <task completionQuantity="1" id="a80a873a2-ae65-43b2-a15f-6b08bb96a9fb" isForCompensation="false" name="Create Purchase Order (Ordering Company)" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>a13d54897-2c08-4ca2-9259-3ce05843ae1e</incoming>
+         <outgoing>f1d2a574-a57e-4e37-89a4-9dcd0b544dfc</outgoing>
+      </task>
+      <task completionQuantity="1" id="a6c8805ae-9278-424a-a82c-a149343011b4" isForCompensation="false" name="Create Sales Order (Delivering Company)" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>f1d2a574-a57e-4e37-89a4-9dcd0b544dfc</incoming>
+         <outgoing>a07eebe06-dd5a-4325-b99f-a14fe3641077</outgoing>
+      </task>
+      <task completionQuantity="1" id="a8b11fbcd-f372-4a56-a3db-0dd68b6d7293" isForCompensation="false" name="Transfer Stock (VSIT) from Delivering to Ordering Company" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>a04057f7b-a407-43ae-bb54-89e1da9b170f</incoming>
+         <outgoing>a9af4427b-26f8-4738-af6d-86d66656d319</outgoing>
+      </task>
+      <task completionQuantity="1" id="a871e5a22-009b-4349-9e4d-326ad62c969d" isForCompensation="false" name="Post Goods Issue from VSIT (Ordering Company) to Customer" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>a9af4427b-26f8-4738-af6d-86d66656d319</incoming>
+         <outgoing>f27f782f-22d0-41cd-90ae-bae61a66dad5</outgoing>
+      </task>
+      <endEvent id="a55be7249-ce65-4039-8e25-1c631be976b1" name="End Event">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-succeedingprocesses" metaValue=""/>
+         </extensionElements>
+         <incoming>f27f782f-22d0-41cd-90ae-bae61a66dad5</incoming>
+         <incoming>f9fff7e8-859d-4dfe-8cde-547fa79802fa</incoming>
+         <incoming>a7c1cffce-5366-4546-9d2d-c2bd12ffb348</incoming>
+      </endEvent>
+      <task completionQuantity="1" id="f563709c-57de-4daf-9035-cabcf6c1378e" isForCompensation="false" name="Transfer Stock into Valuated Stock in Transit (VSIT)" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>a6e778d10-3afc-42c8-8f4f-99d13462d769</incoming>
+         <outgoing>a04057f7b-a407-43ae-bb54-89e1da9b170f</outgoing>
+      </task>
+      <userTask completionQuantity="1" id="a949d38aa-e460-4b52-b937-2c620db15466" implementation="##unspecified" isForCompensation="false" name="Create Outbound Delivery" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>a07eebe06-dd5a-4325-b99f-a14fe3641077</incoming>
+         <incoming>a16e2bd81-2b4e-4d2a-9edb-f674b0dfd4b9</incoming>
+         <outgoing>a56de76c1-ee75-43bb-bde4-7b16a74fd1f8</outgoing>
+      </userTask>
+      <userTask completionQuantity="1" id="b10fb150-aed3-4305-a5c2-d557173ac062" implementation="##unspecified" isForCompensation="false" name="Perform Picking" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>a56de76c1-ee75-43bb-bde4-7b16a74fd1f8</incoming>
+         <outgoing>a721882c0-d373-4d8e-a3be-aa7b40b7e792</outgoing>
+      </userTask>
+      <userTask completionQuantity="1" id="a09124f25-04f7-41b8-8ad1-2f5bba96ee60" implementation="##unspecified" isForCompensation="false" name="Post Goods Issue" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>a721882c0-d373-4d8e-a3be-aa7b40b7e792</incoming>
+         <outgoing>a0015555d-646a-4b67-bf0f-f5e21576b80c</outgoing>
+      </userTask>
+      <parallelGateway gatewayDirection="Diverging" id="fe9bdcae-3fd1-48de-88ef-048a176bb4fa" name="">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <incoming>a0015555d-646a-4b67-bf0f-f5e21576b80c</incoming>
+         <outgoing>a21d68832-285a-4df8-a4f9-2e3f6a8a6669</outgoing>
+         <outgoing>a6e778d10-3afc-42c8-8f4f-99d13462d769</outgoing>
+         <outgoing>bb5e1826-d754-4ff1-83e3-8c9417587344</outgoing>
+         <outgoing>a94022d01-e260-4b5f-b096-92df5e11dd9a</outgoing>
+      </parallelGateway>
+      <userTask completionQuantity="1" id="d6518668-2689-4bc9-b1e1-f790a6343d14" implementation="##unspecified" isForCompensation="false" name="Create Intercompany Invoice" startQuantity="1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffcc"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessdisplayid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-mcdtaskactivityprerequisite" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalnistcontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-generalriskandcontrolsdicti" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-kpi" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocumentation" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-accountable" metaValue=""/>
+            <signavio:signavioMetaData metaKey="itsystems" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-screenflow" metaValue=""/>
+            <signavio:signavioMetaData metaKey="responsible" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowdocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="informed" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcrisk" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-businesscapability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-sapenablenowrelevant2" metaValue=""/>
+            <signavio:signavioMetaData metaKey="consulted" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grccontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessid" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-activitycontrol" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-externaldocument" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-capability" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-grcprocessurl" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-measures" metaValue=""/>
+         </extensionElements>
+         <incoming>bb5e1826-d754-4ff1-83e3-8c9417587344</incoming>
+         <incoming>a94022d01-e260-4b5f-b096-92df5e11dd9a</incoming>
+         <outgoing>a1710e834-a04b-41d3-b955-3648aa455266</outgoing>
+      </userTask>
+      <sequenceFlow id="a1a0170b4-eb14-4811-92fa-15d897e0d9b8" isImmediate="true" name="" sourceRef="a7e0558a7-6e63-40d6-b6ed-44392488b827" targetRef="e0329d24-572c-4316-8406-d9ef220c0c1f">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="f1d2a574-a57e-4e37-89a4-9dcd0b544dfc" isImmediate="true" name="" sourceRef="a80a873a2-ae65-43b2-a15f-6b08bb96a9fb" targetRef="a6c8805ae-9278-424a-a82c-a149343011b4">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a9af4427b-26f8-4738-af6d-86d66656d319" isImmediate="true" name="" sourceRef="a8b11fbcd-f372-4a56-a3db-0dd68b6d7293" targetRef="a871e5a22-009b-4349-9e4d-326ad62c969d">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="f27f782f-22d0-41cd-90ae-bae61a66dad5" isImmediate="true" name="" sourceRef="a871e5a22-009b-4349-9e4d-326ad62c969d" targetRef="a55be7249-ce65-4039-8e25-1c631be976b1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a04057f7b-a407-43ae-bb54-89e1da9b170f" isImmediate="true" name="" sourceRef="f563709c-57de-4daf-9035-cabcf6c1378e" targetRef="a8b11fbcd-f372-4a56-a3db-0dd68b6d7293">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a56de76c1-ee75-43bb-bde4-7b16a74fd1f8" isImmediate="true" name="" sourceRef="a949d38aa-e460-4b52-b937-2c620db15466" targetRef="b10fb150-aed3-4305-a5c2-d557173ac062">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a721882c0-d373-4d8e-a3be-aa7b40b7e792" isImmediate="true" name="" sourceRef="b10fb150-aed3-4305-a5c2-d557173ac062" targetRef="a09124f25-04f7-41b8-8ad1-2f5bba96ee60">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a0015555d-646a-4b67-bf0f-f5e21576b80c" isImmediate="true" name="" sourceRef="a09124f25-04f7-41b8-8ad1-2f5bba96ee60" targetRef="fe9bdcae-3fd1-48de-88ef-048a176bb4fa">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a13d54897-2c08-4ca2-9259-3ce05843ae1e" isImmediate="true" name="" sourceRef="e0329d24-572c-4316-8406-d9ef220c0c1f" targetRef="a80a873a2-ae65-43b2-a15f-6b08bb96a9fb">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="f9fff7e8-859d-4dfe-8cde-547fa79802fa" isImmediate="true" name="" sourceRef="d1cf4baf-2db0-46a8-8fef-5e4ab031c257" targetRef="a55be7249-ce65-4039-8e25-1c631be976b1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a7c1cffce-5366-4546-9d2d-c2bd12ffb348" isImmediate="true" name="" sourceRef="a10c139b8-b49a-43b6-85a3-e40e85a059ad" targetRef="a55be7249-ce65-4039-8e25-1c631be976b1">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a07eebe06-dd5a-4325-b99f-a14fe3641077" isImmediate="true" name="" sourceRef="a6c8805ae-9278-424a-a82c-a149343011b4" targetRef="a949d38aa-e460-4b52-b937-2c620db15466">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a16e2bd81-2b4e-4d2a-9edb-f674b0dfd4b9" isImmediate="true" name="" sourceRef="e0329d24-572c-4316-8406-d9ef220c0c1f" targetRef="a949d38aa-e460-4b52-b937-2c620db15466">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a21d68832-285a-4df8-a4f9-2e3f6a8a6669" isImmediate="true" name="" sourceRef="fe9bdcae-3fd1-48de-88ef-048a176bb4fa" targetRef="d1cf4baf-2db0-46a8-8fef-5e4ab031c257">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a6e778d10-3afc-42c8-8f4f-99d13462d769" isImmediate="true" name="" sourceRef="fe9bdcae-3fd1-48de-88ef-048a176bb4fa" targetRef="f563709c-57de-4daf-9035-cabcf6c1378e">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a1710e834-a04b-41d3-b955-3648aa455266" isImmediate="true" name="" sourceRef="d6518668-2689-4bc9-b1e1-f790a6343d14" targetRef="a10c139b8-b49a-43b6-85a3-e40e85a059ad">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="bb5e1826-d754-4ff1-83e3-8c9417587344" isImmediate="true" name="" sourceRef="fe9bdcae-3fd1-48de-88ef-048a176bb4fa" targetRef="d6518668-2689-4bc9-b1e1-f790a6343d14">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="a94022d01-e260-4b5f-b096-92df5e11dd9a" isImmediate="true" name="" sourceRef="fe9bdcae-3fd1-48de-88ef-048a176bb4fa" targetRef="d6518668-2689-4bc9-b1e1-f790a6343d14">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <association associationDirection="None" id="bdaed131-e695-431f-ae69-f35c483ef91a" sourceRef="e0329d24-572c-4316-8406-d9ef220c0c1f" targetRef="a54fb5a4-10b8-49d3-a20b-0e3f1a37db26">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </association>
+      <association associationDirection="None" id="a39413eb9-b4b9-4bb3-9b73-11ce6b46bcfe" sourceRef="a8b11fbcd-f372-4a56-a3db-0dd68b6d7293" targetRef="a74c2f62-a264-4d6e-ad61-76826902c413">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </association>
+      <association associationDirection="None" id="a81304bec-ab50-4343-815e-7ff1854eb70b" sourceRef="a871e5a22-009b-4349-9e4d-326ad62c969d" targetRef="a5d9e1a37-d9f5-4052-a39d-1b400b522d69">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </association>
+      <association associationDirection="None" id="acf08192-a048-4182-953a-d6bb1ad73b40" sourceRef="a949d38aa-e460-4b52-b937-2c620db15466" targetRef="e7a4e071-3827-4f27-9d3f-92b11333bde7">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </association>
+      <textAnnotation id="a54fb5a4-10b8-49d3-a20b-0e3f1a37db26" signavio:alignment="left" textFormat="text/plain">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-projectsissuecategory" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-projectsjiraitemtop10focust" metaValue=""/>
+         </extensionElements>
+         <text>Leading sales order from a logistical perspective; performs ATP in delivering company</text>
+      </textAnnotation>
+      <textAnnotation id="a74c2f62-a264-4d6e-ad61-76826902c413" signavio:alignment="left" textFormat="text/plain">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-projectsissuecategory" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-projectsjiraitemtop10focust" metaValue=""/>
+         </extensionElements>
+         <text>Posted at the internal transfer of control date; internal revenue and COGS can be recognized</text>
+      </textAnnotation>
+      <textAnnotation id="a5d9e1a37-d9f5-4052-a39d-1b400b522d69" signavio:alignment="left" textFormat="text/plain">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-projectsissuecategory" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-projectsjiraitemtop10focust" metaValue=""/>
+         </extensionElements>
+         <text>Posted at the external transfer of control date; external revenue and COGS can be recognized</text>
+      </textAnnotation>
+      <textAnnotation id="e7a4e071-3827-4f27-9d3f-92b11333bde7" signavio:alignment="left" textFormat="text/plain">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMetaData metaKey="meta-projectsissuecategory" metaValue=""/>
+            <signavio:signavioMetaData metaKey="meta-projectsjiraitemtop10focust" metaValue=""/>
+         </extensionElements>
+         <text>Logistical data is taken over from the sales order of the ordering company; financial data is copied from the sales order of the delivering company</text>
+      </textAnnotation>
+   </process>
+   <bpmndi:BPMNDiagram id="sid-787b79a9-cc24-43d0-8be0-d42a76ceb660" name="EML_2023_5D2_EN_XX_V1.0">
+      <bpmndi:BPMNPlane bpmnElement="sid-fb22235b-45f4-49cb-b434-842187251ca1" id="sid-3223c3f7-4440-4d50-bf9d-bfa5f3f2dbab">
+         <bpmndi:BPMNShape bpmnElement="c3e7a88a-717f-431e-ba09-aa9cc40353e9" id="c3e7a88a-717f-431e-ba09-aa9cc40353e9_gui" isHorizontal="false">
+            <omgdc:Bounds height="1301.0" width="1887.75" x="0.0" y="0.0"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="12.0" width="199.028564453125" x="844.3607177734375" y="5.0"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a6edf3327-e2f9-46b7-a05b-f138779b8c98" id="a6edf3327-e2f9-46b7-a05b-f138779b8c98_gui" isHorizontal="false">
+            <omgdc:Bounds height="1271.0" width="230.625" x="0.0" y="30.0"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="24.0" width="214.45713806152344" x="8.083427429199219" y="36.0"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="c75d8a34-20cf-4330-8efe-412f69269ef5" id="c75d8a34-20cf-4330-8efe-412f69269ef5_gui" isHorizontal="false">
+            <omgdc:Bounds height="1271.0" width="419.0" x="230.625" y="30.0"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="12.0" width="176.65716552734375" x="351.7964172363281" y="36.0"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a88491afd-012b-41a3-a1e0-336d8e02c1ec" id="a88491afd-012b-41a3-a1e0-336d8e02c1ec_gui" isHorizontal="false">
+            <omgdc:Bounds height="1271.0" width="455.375" x="649.625" y="30.0"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="12.0" width="40.88572692871094" x="856.8701400756836" y="36.0"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a7c169eaa-e389-4f80-8f66-58ff87c70b71" id="a7c169eaa-e389-4f80-8f66-58ff87c70b71_gui" isHorizontal="false">
+            <omgdc:Bounds height="1271.0" width="412.5" x="1105.0" y="30.0"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="12.0" width="221.39999389648438" x="1200.5500030517578" y="36.0"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="d55f6f9d-78e1-499f-afc8-db734f4ae462" id="d55f6f9d-78e1-499f-afc8-db734f4ae462_gui" isHorizontal="false">
+            <omgdc:Bounds height="1271.0" width="370.25" x="1517.5" y="30.0"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="12.0" width="182.05712890625" x="1611.596435546875" y="36.0"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="e0329d24-572c-4316-8406-d9ef220c0c1f" id="e0329d24-572c-4316-8406-d9ef220c0c1f_gui">
+            <omgdc:Bounds height="60.0" width="100.0" x="60.5" y="146.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="24.0" width="67.88571166992188" x="76.55714416503906" y="162.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a7e0558a7-6e63-40d6-b6ed-44392488b827" id="a7e0558a7-6e63-40d6-b6ed-44392488b827_gui">
+            <omgdc:Bounds height="30.0" width="30.0" x="95.5" y="83.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-2d3619e1-282d-4249-88dc-6435cf995859">
+               <omgdc:Bounds height="11.0" width="63.642852783203125" x="78.67857360839844" y="115.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="d1cf4baf-2db0-46a8-8fef-5e4ab031c257" id="d1cf4baf-2db0-46a8-8fef-5e4ab031c257_gui">
+            <omgdc:Bounds height="60.0" width="100.0" x="390.375" y="562.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="36.0" width="64.02857208251953" x="408.36071395874023" y="572.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a10c139b8-b49a-43b6-85a3-e40e85a059ad" id="a10c139b8-b49a-43b6-85a3-e40e85a059ad_gui">
+            <omgdc:Bounds height="60.0" width="100.0" x="390.0" y="955.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="36.0" width="85.62857055664062" x="397.1857147216797" y="965.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a80a873a2-ae65-43b2-a15f-6b08bb96a9fb" id="a80a873a2-ae65-43b2-a15f-6b08bb96a9fb_gui">
+            <omgdc:Bounds height="60.0" width="100.0" x="720.3055555555557" y="146.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="36.0" width="87.94285583496094" x="726.3341276380752" y="156.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a6c8805ae-9278-424a-a82c-a149343011b4" id="a6c8805ae-9278-424a-a82c-a149343011b4_gui">
+            <omgdc:Bounds height="60.0" width="100.0" x="919.3055555555557" y="146.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="36.0" width="91.80000305175781" x="923.4055540296768" y="156.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a8b11fbcd-f372-4a56-a3db-0dd68b6d7293" id="a8b11fbcd-f372-4a56-a3db-0dd68b6d7293_gui">
+            <omgdc:Bounds height="69.0" width="127.0" x="806.3055555555557" y="748.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="48.0" width="118.80000305175781" x="810.4055540296768" y="757.0"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a871e5a22-009b-4349-9e4d-326ad62c969d" id="a871e5a22-009b-4349-9e4d-326ad62c969d_gui">
+            <omgdc:Bounds height="86.0" width="127.0" x="807.0" y="855.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="48.0" width="111.08572387695312" x="814.9571380615234" y="872.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a55be7249-ce65-4039-8e25-1c631be976b1" id="a55be7249-ce65-4039-8e25-1c631be976b1_gui">
+            <omgdc:Bounds height="26.0" width="26.0" x="849.0" y="1127.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-2d3619e1-282d-4249-88dc-6435cf995859">
+               <omgdc:Bounds height="11.0" width="50.91429138183594" x="837.542854309082" y="1157.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="f563709c-57de-4daf-9035-cabcf6c1378e" id="f563709c-57de-4daf-9035-cabcf6c1378e_gui">
+            <omgdc:Bounds height="67.0" width="127.0" x="807.0" y="628.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="36.0" width="104.91427612304688" x="818.0428619384766" y="642.0"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a949d38aa-e460-4b52-b937-2c620db15466" id="a949d38aa-e460-4b52-b937-2c620db15466_gui">
+            <omgdc:Bounds height="60.0" width="100.0" x="1190.5" y="246.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="36.0" width="54.77142333984375" x="1213.1142883300781" y="256.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="b10fb150-aed3-4305-a5c2-d557173ac062" id="b10fb150-aed3-4305-a5c2-d557173ac062_gui">
+            <omgdc:Bounds height="60.0" width="100.0" x="1191.0" y="353.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="12.0" width="82.5428466796875" x="1199.7285766601562" y="375.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a09124f25-04f7-41b8-8ad1-2f5bba96ee60" id="a09124f25-04f7-41b8-8ad1-2f5bba96ee60_gui">
+            <omgdc:Bounds height="60.0" width="100.0" x="1191.0" y="459.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="24.0" width="63.25714111328125" x="1209.3714294433594" y="475.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="fe9bdcae-3fd1-48de-88ef-048a176bb4fa" id="fe9bdcae-3fd1-48de-88ef-048a176bb4fa_gui">
+            <omgdc:Bounds height="40.0" width="40.0" x="1220.5" y="572.5"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="d6518668-2689-4bc9-b1e1-f790a6343d14" id="d6518668-2689-4bc9-b1e1-f790a6343d14_gui">
+            <omgdc:Bounds height="60.0" width="100.0" x="1652.5" y="562.5"/>
+            <bpmndi:BPMNLabel labelStyle="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+               <omgdc:Bounds height="36.0" width="74.82857513427734" x="1665.0857124328613" y="572.5"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a54fb5a4-10b8-49d3-a20b-0e3f1a37db26" id="a54fb5a4-10b8-49d3-a20b-0e3f1a37db26_gui">
+            <omgdc:Bounds height="118.0" width="162.0" x="29.5" y="262.5"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a74c2f62-a264-4d6e-ad61-76826902c413" id="a74c2f62-a264-4d6e-ad61-76826902c413_gui">
+            <omgdc:Bounds height="79.0" width="121.0" x="960.3055555555557" y="738.5"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="a5d9e1a37-d9f5-4052-a39d-1b400b522d69" id="a5d9e1a37-d9f5-4052-a39d-1b400b522d69_gui">
+            <omgdc:Bounds height="81.0" width="128.0" x="957.0" y="844.5"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="e7a4e071-3827-4f27-9d3f-92b11333bde7" id="e7a4e071-3827-4f27-9d3f-92b11333bde7_gui">
+            <omgdc:Bounds height="91.0" width="164.0" x="1333.5" y="230.5"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNEdge bpmnElement="a1a0170b4-eb14-4811-92fa-15d897e0d9b8" id="a1a0170b4-eb14-4811-92fa-15d897e0d9b8_gui">
+            <omgdi:waypoint x="110.5" y="113.5"/>
+            <omgdi:waypoint x="110.5" y="146.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="bdaed131-e695-431f-ae69-f35c483ef91a" id="bdaed131-e695-431f-ae69-f35c483ef91a_gui">
+            <omgdi:waypoint x="108.79166666666697" y="206.5"/>
+            <omgdi:waypoint x="108.79166666666697" y="262.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="f1d2a574-a57e-4e37-89a4-9dcd0b544dfc" id="f1d2a574-a57e-4e37-89a4-9dcd0b544dfc_gui">
+            <omgdi:waypoint x="820.3055555555557" y="176.5"/>
+            <omgdi:waypoint x="919.3055555555557" y="176.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a9af4427b-26f8-4738-af6d-86d66656d319" id="a9af4427b-26f8-4738-af6d-86d66656d319_gui">
+            <omgdi:waypoint x="870.4861111111113" y="817.5"/>
+            <omgdi:waypoint x="870.4861111111113" y="855.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="f27f782f-22d0-41cd-90ae-bae61a66dad5" id="f27f782f-22d0-41cd-90ae-bae61a66dad5_gui">
+            <omgdi:waypoint x="866.3171487603306" y="941.5"/>
+            <omgdi:waypoint x="862.2820247933885" y="1127.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a04057f7b-a407-43ae-bb54-89e1da9b170f" id="a04057f7b-a407-43ae-bb54-89e1da9b170f_gui">
+            <omgdi:waypoint x="871.5" y="695.5"/>
+            <omgdi:waypoint x="871.5" y="748.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a39413eb9-b4b9-4bb3-9b73-11ce6b46bcfe" id="a39413eb9-b4b9-4bb3-9b73-11ce6b46bcfe_gui">
+            <omgdi:waypoint x="933.3055555555557" y="780.25"/>
+            <omgdi:waypoint x="960.3055555555557" y="780.25"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a81304bec-ab50-4343-815e-7ff1854eb70b" id="a81304bec-ab50-4343-815e-7ff1854eb70b_gui">
+            <omgdi:waypoint x="934.0" y="888.875"/>
+            <omgdi:waypoint x="957.0" y="888.875"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a56de76c1-ee75-43bb-bde4-7b16a74fd1f8" id="a56de76c1-ee75-43bb-bde4-7b16a74fd1f8_gui">
+            <omgdi:waypoint x="1240.625" y="306.5"/>
+            <omgdi:waypoint x="1240.625" y="353.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a721882c0-d373-4d8e-a3be-aa7b40b7e792" id="a721882c0-d373-4d8e-a3be-aa7b40b7e792_gui">
+            <omgdi:waypoint x="1241.0" y="413.5"/>
+            <omgdi:waypoint x="1241.0" y="459.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a0015555d-646a-4b67-bf0f-f5e21576b80c" id="a0015555d-646a-4b67-bf0f-f5e21576b80c_gui">
+            <omgdi:waypoint x="1240.7466216216217" y="519.5"/>
+            <omgdi:waypoint x="1240.5675675675675" y="572.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="acf08192-a048-4182-953a-d6bb1ad73b40" id="acf08192-a048-4182-953a-d6bb1ad73b40_gui">
+            <omgdi:waypoint x="1290.5" y="275.75"/>
+            <omgdi:waypoint x="1333.5" y="275.75"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a13d54897-2c08-4ca2-9259-3ce05843ae1e" id="a13d54897-2c08-4ca2-9259-3ce05843ae1e_gui">
+            <omgdi:waypoint x="160.5" y="176.5"/>
+            <omgdi:waypoint x="720.3055555555557" y="176.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="f9fff7e8-859d-4dfe-8cde-547fa79802fa" id="f9fff7e8-859d-4dfe-8cde-547fa79802fa_gui">
+            <omgdi:waypoint x="390.375" y="592.5"/>
+            <omgdi:waypoint x="332.68055555555566" y="592.5"/>
+            <omgdi:waypoint x="332.68055555555566" y="1142.5"/>
+            <omgdi:waypoint x="849.0" y="1140.5491196767337"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a7c1cffce-5366-4546-9d2d-c2bd12ffb348" id="a7c1cffce-5366-4546-9d2d-c2bd12ffb348_gui">
+            <omgdi:waypoint x="490.0" y="985.5"/>
+            <omgdi:waypoint x="864.0" y="985.5"/>
+            <omgdi:waypoint x="862.1677419354838" y="1127.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a07eebe06-dd5a-4325-b99f-a14fe3641077" id="a07eebe06-dd5a-4325-b99f-a14fe3641077_gui">
+            <omgdi:waypoint x="1019.3055555555557" y="176.5"/>
+            <omgdi:waypoint x="1240.5" y="176.5"/>
+            <omgdi:waypoint x="1240.5" y="246.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a16e2bd81-2b4e-4d2a-9edb-f674b0dfd4b9" id="a16e2bd81-2b4e-4d2a-9edb-f674b0dfd4b9_gui">
+            <omgdi:waypoint x="160.5" y="176.5"/>
+            <omgdi:waypoint x="675.75" y="176.5"/>
+            <omgdi:waypoint x="675.75" y="274.5"/>
+            <omgdi:waypoint x="1190.5" y="274.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a21d68832-285a-4df8-a4f9-2e3f6a8a6669" id="a21d68832-285a-4df8-a4f9-2e3f6a8a6669_gui">
+            <omgdi:waypoint x="1220.5" y="592.5133133632884"/>
+            <omgdi:waypoint x="490.375" y="592.9993343318356"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a6e778d10-3afc-42c8-8f4f-99d13462d769" id="a6e778d10-3afc-42c8-8f4f-99d13462d769_gui">
+            <omgdi:waypoint x="1240.5" y="612.5"/>
+            <omgdi:waypoint x="1240.5" y="665.3472222222222"/>
+            <omgdi:waypoint x="934.0" y="665.3472222222222"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a1710e834-a04b-41d3-b955-3648aa455266" id="a1710e834-a04b-41d3-b955-3648aa455266_gui">
+            <omgdi:waypoint x="1702.5" y="622.5"/>
+            <omgdi:waypoint x="1702.5" y="1066.0"/>
+            <omgdi:waypoint x="440.0" y="1066.0"/>
+            <omgdi:waypoint x="440.0" y="1015.5"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="bb5e1826-d754-4ff1-83e3-8c9417587344" id="bb5e1826-d754-4ff1-83e3-8c9417587344_gui">
+            <omgdi:waypoint x="1260.5" y="592.4273607748185"/>
+            <omgdi:waypoint x="1652.5" y="591.0036319612591"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="a94022d01-e260-4b5f-b096-92df5e11dd9a" id="a94022d01-e260-4b5f-b096-92df5e11dd9a_gui">
+            <omgdi:waypoint x="1260.5" y="592.5"/>
+            <omgdi:waypoint x="1652.5" y="592.5"/>
+         </bpmndi:BPMNEdge>
+      </bpmndi:BPMNPlane>
+      <bpmndi:BPMNLabelStyle id="sid-2d3619e1-282d-4249-88dc-6435cf995859">
+         <omgdc:Font isBold="false" isItalic="false" isStrikeThrough="false" isUnderline="false" name="Arial" size="11.0"/>
+      </bpmndi:BPMNLabelStyle>
+      <bpmndi:BPMNLabelStyle id="sid-7916aea5-0f21-44b4-9ca2-53d9c72098e3">
+         <omgdc:Font isBold="false" isItalic="false" isStrikeThrough="false" isUnderline="false" name="Arial" size="12.0"/>
+      </bpmndi:BPMNLabelStyle>
+   </bpmndi:BPMNDiagram>
+</definitions>

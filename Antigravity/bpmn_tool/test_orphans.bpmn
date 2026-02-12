@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" id="Definitions_Orphans" targetNamespace="http://bpmn.io/schema/bpmn">
+  <bpmn:process id="Process_Orphans" isExecutable="false">
+    
+    <!-- Dead End Task (Has incoming, no outgoing) -->
+    <bpmn:startEvent id="Start_1" name="Start">
+      <bpmn:outgoing>Flow_1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="Task_DeadEnd" name="Dead End">
+      <bpmn:incoming>Flow_1</bpmn:incoming>
+    </bpmn:task>
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="Start_1" targetRef="Task_DeadEnd" />
+
+    <!-- Uninitiated Task (Has outgoing, no incoming) -->
+    <bpmn:task id="Task_Uninitiated" name="Uninitiated">
+      <bpmn:outgoing>Flow_2</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="End_1" name="End">
+      <bpmn:incoming>Flow_2</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="Task_Uninitiated" targetRef="End_1" />
+
+  </bpmn:process>
+</bpmn:definitions>

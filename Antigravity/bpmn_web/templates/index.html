@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPMN Perfectionist</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>BPMN <span class="highlight">Perfectionist</span></h1>
+            <p>Upload your BPMN 2.0 diagram and let AI ensure it meets 100% adherence standards.</p>
+        </header>
+        
+        <div class="upload-area" id="drop-zone">
+            <div class="icon"><i class="fas fa-cloud-upload-alt"></i></div>
+            <h3>Drag & Drop your .bpmn or .bpmn2 file here</h3>
+            <p>or</p>
+            <input type="file" id="file-input" accept=".bpmn,.xml,.bpmn2" hidden>
+            <button class="btn primary" onclick="document.getElementById('file-input').click()">Browse Files</button>
+        </div>
+
+        <div class="status-area" id="status-area" style="display: none;">
+            <div class="loader"></div>
+            <p id="status-text">Processing...</p>
+        </div>
+
+        <div class="results-area" id="results-area" style="display: none;">
+            <div class="card">
+                <h2>Analysis Report</h2>
+                <div class="metrics">
+                    <div class="metric">
+                        <span class="label">Initial Score</span>
+                        <span class="value" id="initial-score">0%</span>
+                    </div>
+                    <div class="metric">
+                        <span class="label">Issues Found</span>
+                        <span class="value" id="initial-issues">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card result-success">
+                <h2>Correction Complete</h2>
+                <div class="metrics">
+                    <div class="metric">
+                        <span class="label">Final Score</span>
+                        <span class="value highlight-green" id="final-score">100%</span>
+                    </div>
+                     <div class="metric">
+                        <span class="label">Issues Remaining</span>
+                        <span class="value" id="final-issues">0</span>
+                    </div>
+                </div>
+                <div class="log" id="fix-log"></div>
+                <a id="download-btn" href="#" class="btn primary download-btn"><i class="fas fa-download"></i> Download Fixed BPMN</a>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

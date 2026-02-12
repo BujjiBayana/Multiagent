@@ -1,0 +1,14 @@
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\bin\Debug\net9.0\BpmnTool.exe
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\bin\Debug\net9.0\BpmnTool.deps.json
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\bin\Debug\net9.0\BpmnTool.runtimeconfig.json
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\bin\Debug\net9.0\BpmnTool.dll
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\bin\Debug\net9.0\BpmnTool.pdb
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\obj\Debug\net9.0\BpmnTool.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\obj\Debug\net9.0\BpmnTool.AssemblyInfoInputs.cache
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\obj\Debug\net9.0\BpmnTool.AssemblyInfo.cs
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\obj\Debug\net9.0\BpmnTool.csproj.CoreCompileInputs.cache
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\obj\Debug\net9.0\BpmnTool.dll
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\obj\Debug\net9.0\refint\BpmnTool.dll
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\obj\Debug\net9.0\BpmnTool.pdb
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\obj\Debug\net9.0\BpmnTool.genruntimeconfig.cache
+C:\Users\I319926\.gemini\antigravity\playground\static-halley\BpmnTool\obj\Debug\net9.0\ref\BpmnTool.dll

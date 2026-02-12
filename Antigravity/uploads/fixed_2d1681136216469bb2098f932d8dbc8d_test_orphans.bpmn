@@ -1,0 +1,23 @@
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" id="Definitions_Orphans" targetNamespace="http://bpmn.io/schema/bpmn">
+  <bpmn:process id="Process_Orphans" isExecutable="false">
+    
+    
+    <bpmn:startEvent id="AutoStart_4e23e1b7" name="Auto Fixed Start"><bpmn:outgoing>Flow_7af9ea03</bpmn:outgoing></bpmn:startEvent><bpmn:startEvent id="Start_1" name="Start">
+      <bpmn:outgoing>Flow_1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="Task_DeadEnd" name="Dead End">
+      <bpmn:incoming>Flow_1</bpmn:incoming>
+    <bpmn:outgoing>Flow_b507d112</bpmn:outgoing></bpmn:task>
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="Start_1" targetRef="Task_DeadEnd" />
+
+    
+    <bpmn:task id="Task_Uninitiated" name="Uninitiated">
+      <bpmn:outgoing>Flow_2</bpmn:outgoing>
+    <bpmn:incoming>Flow_7af9ea03</bpmn:incoming></bpmn:task>
+    <bpmn:endEvent id="End_1" name="End">
+      <bpmn:incoming>Flow_2</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="Task_Uninitiated" targetRef="End_1" />
+
+  <bpmn:endEvent id="AutoEnd_d191b2fc" name="Auto Fixed End"><bpmn:incoming>Flow_b507d112</bpmn:incoming></bpmn:endEvent><bpmn:sequenceFlow id="Flow_b507d112" sourceRef="Task_DeadEnd" targetRef="AutoEnd_d191b2fc" /><bpmn:sequenceFlow id="Flow_7af9ea03" sourceRef="AutoStart_4e23e1b7" targetRef="Task_Uninitiated" /></bpmn:process>
+</bpmn:definitions>
